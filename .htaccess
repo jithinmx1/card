@@ -1,0 +1,10 @@
+# DO NOT REMOVE. ALERTS PHUSION PASSENGER TO ROUTE TO NODE.JS
+PassengerAppType node
+PassengerStartupFile server.js
+PassengerAppRoot /home/u133338986/domains/lightsalmon-pelican-921054.hostingersite.com/public_html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^(.*)$ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>

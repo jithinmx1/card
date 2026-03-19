@@ -1,0 +1,6 @@
+.vercel
+node_modules
+.next
+deploy.zip
+node_output.log
+*.log

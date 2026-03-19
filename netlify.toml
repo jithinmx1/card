@@ -1,0 +1,7 @@
+[build]
+  command = "echo 'Already built'"
+  publish = ".next"
+
+[dev]
+  command = "node server.js"
+  port = 3000
